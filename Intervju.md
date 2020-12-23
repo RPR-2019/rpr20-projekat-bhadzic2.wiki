@@ -1,7 +1,7 @@
 Dodijeljena tema: "Aplikacija za evidenciju inspekcijskih poslova"
 
 1. Da li je aplikacija potrebna za samo jednu vrstu inspekcijskih poslova ili neku određenu, ako da koju/koje te koji su podaci za svaku potrebni?
-2. Zašto Vam je potrebna ova aplikacija, koja je njena osnovna namjena?
+2. Zašto Vam je potrebna ova aplikacija, koja je njena osnovna namjena, ako možete malo detaljnije opisati?
 2. Da li možete dati malo detaljniji opis kako bi ova aplikacija funkcionisala i šta Vam je sve potrebno da ona sadrži?
 3. Ko će sve unositi podatke u ovu aplikaciju, da li će ljudi koji rade sami unositi posao koji su obavili ili postoji neka druga osoba koja vodi 
    evidenciju ili eventualno kontrolu?
